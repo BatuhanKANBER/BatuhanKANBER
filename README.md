@@ -46,7 +46,6 @@ What the company projects I contribute to are built with.
 | [**Pit Wall**](https://github.com/BatuhanKANBER/pitwall) | macOS app that shows Claude Code terminals as F1 cars, so you can see which one is running and which one needs you | Electron, JavaScript |
 | [**Kolay Telefon**](https://github.com/BatuhanKANBER/kolay-telefon) | Simplifies an Android phone for older users with one button, and restores it with one button | React Native, Expo, Kotlin |
 | [**Ödeme Takip**](https://github.com/BatuhanKANBER/OdemeTakip) | Android app for tracking monthly bills, rent, cards and installments | React Native, Expo, TypeScript |
-| [**Microservices**](https://github.com/BatuhanKANBER/Microservices) | Sample e-commerce backend split into services that communicate through a message queue | Java, Spring Boot, RabbitMQ, Redis |
 
 ## GitHub Stats
 
