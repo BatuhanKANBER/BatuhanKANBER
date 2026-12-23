@@ -48,7 +48,7 @@ What the company projects I contribute to are built with.
 | [**Kolay Telefon**](https://github.com/BatuhanKANBER/kolay-telefon) | Simplifies an Android phone for older users with one button, and restores it with one button | React Native, Expo, Kotlin |
 | [**Ödeme Takip**](https://github.com/BatuhanKANBER/OdemeTakip) | Android app for tracking monthly bills, rent, cards and installments | React Native, Expo, TypeScript |
 | [**Color Rain**](https://play.google.com/store/apps/details?id=com.KanberSoft.ColorRain) | Mobile arcade game about catching falling raindrops of the right color | Unity, C# |
-| **Magiclardo** | Level-based mobile billiards game with spells that change the table | Unity, C# |
+| **Magiclardo** 🚧 | *In development.* Level-based mobile billiards game with spells that change the table | Unity, C# |
 | [**15–0**](https://batuhankanber.github.io/15-0/) | Champions League simulator: draft 11 players from 100 historic squads and play for the cup | JavaScript, HTML, CSS |
 | [**Ülke Say**](https://batuhankanber.github.io/UlkeSay/) | Browser game: name as many countries as you can in 15 minutes | React, Vite |
 
