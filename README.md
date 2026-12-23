@@ -12,7 +12,7 @@ TypeScript · NestJS · React · React Native · Java / Spring Boot
 
 ## About
 
-I build business software end to end: GraphQL APIs, web dashboards and the mobile apps people use in the field. At work I develop a production ERP platform. In my own time I build mobile and desktop apps.
+I build business software end to end: GraphQL APIs, web dashboards and the mobile apps people use in the field. At work I develop a production ERP platform. In my own time I build mobile apps, desktop apps and games.
 
 - 🎓 Information Systems Engineering, Kocaeli University
 - 💼 Working on ERP modules such as orders, shipments, gate control, quality control and accounting integration
@@ -37,6 +37,7 @@ What the company projects I contribute to are built with.
 | :--- | :--- |
 | **Java** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white) |
 | **Mobile & Desktop** | ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white) |
+| **Games** | ![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square) |
 | **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-126ED3?style=flat-square&logo=sonarqubeserver&logoColor=white) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square) ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white) |
 
 ## Featured Projects
@@ -46,6 +47,10 @@ What the company projects I contribute to are built with.
 | [**Pit Wall**](https://github.com/BatuhanKANBER/pitwall) | macOS app that shows Claude Code terminals as F1 cars, so you can see which one is running and which one needs you | Electron, JavaScript |
 | [**Kolay Telefon**](https://github.com/BatuhanKANBER/kolay-telefon) | Simplifies an Android phone for older users with one button, and restores it with one button | React Native, Expo, Kotlin |
 | [**Ödeme Takip**](https://github.com/BatuhanKANBER/OdemeTakip) | Android app for tracking monthly bills, rent, cards and installments | React Native, Expo, TypeScript |
+| [**Color Rain**](https://play.google.com/store/apps/details?id=com.KanberSoft.ColorRain) | Mobile arcade game about catching falling raindrops of the right color | Unity, C# |
+| **Magiclardo** | Level-based mobile billiards game with spells that change the table | Unity, C# |
+| [**15–0**](https://batuhankanber.github.io/15-0/) | Champions League simulator: draft 11 players from 100 historic squads and play for the cup | JavaScript, HTML, CSS |
+| [**Ülke Say**](https://batuhankanber.github.io/UlkeSay/) | Browser game: name as many countries as you can in 15 minutes | React, Vite |
 
 ## GitHub Stats
 
