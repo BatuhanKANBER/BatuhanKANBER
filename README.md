@@ -52,7 +52,7 @@ What the company projects I contribute to are built with.
 | **Magiclardo** 🚧 | *In development.* Level-based mobile billiards game with spells that change the table | Unity, C# |
 | [**15–0**](https://batuhankanber.github.io/15-0/) | Champions League simulator: draft 11 players from 100 historic squads and play for the cup | JavaScript, HTML, CSS |
 | [**Ülke Say**](https://batuhankanber.github.io/UlkeSay/) | Browser game: name as many countries as you can in 15 minutes | React, Vite |
-| [**Livable Cities with COA**](https://github.com/BatuhanKANBER/COA_OPTIMIAZATION) | Ranks Turkey's 81 provinces by livability across 9 criteria, weighted with the Coati Optimization Algorithm | Python, NumPy, pandas, Jupyter |
+| [**Livable Cities with COA**](https://github.com/BatuhanKANBER/COA_OPTIMIAZATION/blob/main/coa.ipynb) | Ranks Turkey's 81 provinces by livability across 9 criteria, weighted with the Coati Optimization Algorithm | Python, NumPy, pandas, Jupyter |
 
 ## GitHub Stats
 
