@@ -10,14 +10,6 @@ TypeScript · NestJS · React · React Native · Java / Spring Boot
 
 </div>
 
-## About
-
-I build business software end to end: GraphQL APIs, web dashboards and the mobile apps people use in the field. At work I develop a production ERP platform. In my own time I build mobile apps, desktop apps and games.
-
-- 🎓 Information Systems Engineering, Kocaeli University
-- 💼 Working on ERP modules such as orders, shipments, gate control, quality control and accounting integration
-- 📱 Building Android apps with React Native, Expo and Kotlin
-
 ## Tech Stack at Work
 
 What the company projects I contribute to are built with.
